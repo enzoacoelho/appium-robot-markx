@@ -1,0 +1,21 @@
+{
+  "name": "markx-robot",
+  "version": "1.0.0",
+  "description": "Projeto node para ter o servidor appium local",
+  "license": "ISC",
+  "author": "Enzo Coelho",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "appium": "^2.1.3"
+  },
+  "devDependencies": {
+    "appium-uiautomator2-driver": "^2.29.5"
+  }
+}
